@@ -1,4 +1,4 @@
-One day when I wanted to demo `task trips` to a friend I got below error and I couldn't figure out what was causing it. 
+One day, when I try to show the trip details using `task trips` to a friend, I got below error:
 
 Error message:
 
